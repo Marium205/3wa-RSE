@@ -1,0 +1,10 @@
+:root {
+  --background-color: #ffffff;
+
+  /* CONTRASTE OK */
+  --header-bg-color: #1a1a1a;
+  --header-color: #ffffff;
+
+  /* Couleur focus très visible */
+  --focus-color: #ffd400;
+}
